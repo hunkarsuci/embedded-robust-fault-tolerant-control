@@ -4,7 +4,7 @@
 
 ![Planned engineering workflow](docs/figures/architecture.svg)
 
-> **Status: v0.0 — initial scaffold.** This repository is under development. The diagram is conceptual; no implemented algorithms, passing tests or validated results are claimed.
+> **Status: v0.0 - initial scaffold.** This repository is under development. The diagram is conceptual; no implemented algorithms, passing tests or validated results are claimed.
 
 ## Project overview
 
@@ -25,12 +25,12 @@ All milestones below are planned, not completed.
 
 | Phase | Learning and implementation scope |
 | --- | --- |
-| 01 — Embedded foundations | STM32 setup, GPIO, C/C++ basics and debugging |
-| 02 — Timing and interfaces | Timers, interrupts, UART, sampling and logging |
-| 03 — Plant modeling | Low-order laboratory plant model, system identification and desktop simulation |
-| 04 — Discrete control | PID, discretization, tracking and disturbance rejection |
-| 05 — Robustness and faults | Parameter variation, sensor fault experiments in simulation and bench-safe fallback concepts |
-| 06 — Verification | Unit tests, SIL, timing measurements and optional HIL if hardware permits |
+| 01 - Embedded foundations | STM32 setup, GPIO, C/C++ basics and debugging |
+| 02 - Timing and interfaces | Timers, interrupts, UART, sampling and logging |
+| 03 - Plant modeling | Low-order laboratory plant model, system identification and desktop simulation |
+| 04 - Discrete control | PID, discretization, tracking and disturbance rejection |
+| 05 - Robustness and faults | Parameter variation, sensor fault experiments in simulation and bench-safe fallback concepts |
+| 06 - Verification | Unit tests, SIL, timing measurements and optional HIL if hardware permits |
 
 **Minimum viable portfolio deliverable:** A repeatable timed firmware exercise, a desktop plant and controller simulation, and a documented bench experiment if hardware is available.
 
