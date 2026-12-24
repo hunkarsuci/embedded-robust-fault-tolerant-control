@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.15)
+project(bench_example LANGUAGES CXX)
+enable_testing()
+add_executable(bench cpp/src/bench.cpp)
+target_compile_features(bench PRIVATE cxx_std_11)
+add_test(NAME simulated_bench COMMAND bench)
